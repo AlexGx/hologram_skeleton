@@ -1,6 +1,6 @@
 defmodule HologramSkeleton.DefaultLayout do
   use Hologram.Component
-  
+
   def template do
     ~HOLO"""
     <!DOCTYPE html>
